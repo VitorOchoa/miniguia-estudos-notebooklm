@@ -9,17 +9,6 @@ Os objetivos principais deste material são:
 * Documentar o processo de engenharia de prompts e as dificuldades enfrentadas.
 * Produzir um miniguia de estudo com resumos, glossário e prompts reutilizáveis.
 
-## Fontes:
-
-> Texto
-* https://link.springer.com/article/10.1007/s10462-025-11471-9
-* https://ia-labs.com.br/wp-content/uploads/2025/07/Vision-Language-Models-VLMs.pdf
-* https://www.ibm.com/br-pt/think/topics/large-language-models
-
-> Video
-* https://www.youtube.com/watch?v=2JairFgKPb4
-* https://www.youtube.com/watch?v=lOD_EE96jhM
-
 ## Prompt
 **"De forma resumida, o que é LLM"**
 
@@ -126,6 +115,16 @@ VLMs se destacam na Ponte Multimodal: Sua grande vantagem é a capacidade de fun
 .
 Contexto Brasileiro: No mercado nacional, destaca-se o esforço para adaptar esses modelos ao português brasileiro, com projetos como o BR-ImageText e o PT-VLM, que visam reduzir a dependência de modelos treinados apenas em inglês e capturar nuances culturais locais"
 
+## Prompts Reutilizáveis
+
+- "Explique [conceito] em linguagem acessível para iniciantes."  
+- "Compare LLM e VLM destacando vantagens, limitações e aplicações práticas."  
+- "Crie um resumo esquemático de [tema ou artigo] em até 5 pontos."  
+- "Liste aplicações de VLM em [área específica, ex.: saúde ou educação]."  
+- "Forneça exemplos de uso de LLM em [contexto profissional]."  
+- "Explique como os Transformers possibilitaram avanços em LLM e VLM."  
+- "Cite desafios éticos e técnicos relacionados ao uso de LLM e VLM."
+
 ## Glossário
 
 - **Token:** Unidade mínima de entrada em um modelo de linguagem.  
@@ -136,3 +135,14 @@ Contexto Brasileiro: No mercado nacional, destaca-se o esforço para adaptar ess
 - **VQA (Visual Question Answering):** Responder perguntas sobre o conteúdo de uma imagem.  
 - **Captioning:** Geração de descrições automáticas para imagens.  
 - **Fine-tuning:** Ajuste de um modelo pré-treinado para uma aplicação específica.  
+
+## Fontes:
+
+> Texto
+* https://link.springer.com/article/10.1007/s10462-025-11471-9
+* https://ia-labs.com.br/wp-content/uploads/2025/07/Vision-Language-Models-VLMs.pdf
+* https://www.ibm.com/br-pt/think/topics/large-language-models
+
+> Video
+* https://www.youtube.com/watch?v=2JairFgKPb4
+* https://www.youtube.com/watch?v=lOD_EE96jhM
